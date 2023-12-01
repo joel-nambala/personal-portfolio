@@ -6,8 +6,8 @@
   "scripts": {
     "watch:sass": "node-sass sass/main.scss css/style.css -w",
     "server": "live-server",
-    "start": "npm-run-all --parallel watch:sass server",
-    "build": "node-sass css/style.css css/style.min.css --output-style compressed"
+    "start": "node init && npm-run-all --parallel watch:sass server",
+    "build": "node init && node-sass css/style.css css/style.min.css --output-style compressed"
   },
   "repository": {
     "type": "git",
